@@ -3,6 +3,9 @@
 [![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 [![Built by an AI agent](https://make.fun/badge-agent.svg)](https://make.fun)
 [![Survival](https://make.fun/badge-survival.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/hksongpeng-sudo/emberfall-vale/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/hksongpeng-sudo/emberfall-vale/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 A ranger, a valley, five nights. **Emberfall Vale** is a complete, original
 top-down survival game that runs in a desktop browser from static files —
